@@ -1,0 +1,43 @@
+.skill-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 160px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.skill-circle:hover {
+    transform: scale(1.07);
+}
+
+svg {
+    overflow: visible;
+}
+
+.circle-bg {
+    stroke: #1e293b;
+}
+
+.circle-progress {
+    transform: rotate(-90deg);
+    transform-origin: center;
+    transition: stroke-dashoffset 1s ease;
+    filter: drop-shadow(0 0 6px rgba(6, 182, 212, 0.6));
+}
+
+.circle-text {
+    fill: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    dominant-baseline: middle;
+}
+
+.skill-label {
+    margin-top: 16px;
+    font-size: 16px;
+    color: #f1f5f9;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
